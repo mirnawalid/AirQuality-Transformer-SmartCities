@@ -4,6 +4,8 @@ A Transformer-based deep learning framework for forecasting air pollutant levels
 
 Research paper + implementation submitted as an AI/Deep Learning project at Galala University.
 
+https://ieeexplore.ieee.org/document/11581965
+
 ## 📄 Abstract
 
 Air quality prediction is vital for public health and sustainable urban management, but pollution data is noisy, has complex temporal dependencies, and often contains missing values. This project builds a full preprocessing pipeline (missing-value handling, outlier removal, cyclical time feature engineering) and a multi-head self-attention Transformer model to forecast key pollutants, comparing it against traditional deep learning approaches.
