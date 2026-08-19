@@ -1,0 +1,21 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model artifacts (regenerate by rerunning the notebook)
+*.keras
+*.h5
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS / editor junk
+.DS_Store
+__MACOSX/
+Thumbs.db
+.vscode/
+.idea/
